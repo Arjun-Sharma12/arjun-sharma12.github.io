@@ -74,6 +74,9 @@
                         clickAtCurrentPosition();
                         return;
                     }
+                    if (rebindedKey === 13) {
+                        document.activeElement.click();
+                    }
                     const newEvent = new KeyboardEvent('keydown', { keyCode: rebindedKey, which: rebindedKey });
                     document.dispatchEvent(newEvent);
                 }
