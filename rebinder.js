@@ -76,6 +76,7 @@
                     }
                     if (rebindedKey === 13) {
                         document.activeElement.click();
+                        return;
                     }
                     const newEvent = new KeyboardEvent('keydown', { keyCode: rebindedKey, which: rebindedKey });
                     document.dispatchEvent(newEvent);
